@@ -1,0 +1,21 @@
+{
+"name": "STAR_TRANSLATER",
+"short_name": "Translator",
+"start_url": ".",
+"display": "standalone",
+"background_color": "#02141f",
+"theme_color": "#00e5ff",
+"description": "Modern AI Translator",
+"icons": [
+{
+"src": "icon.png",
+"sizes": "192x192",
+"type": "image/png"
+},
+{
+"src": "icon.png",
+"sizes": "512x512",
+"type": "image/png"
+}
+]
+}
